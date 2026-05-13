@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1",
+    "name": "Erniyaz",
+    "email": "admin@erniyaz.kz",
+    "password": "admin123"
+  },
+  {
+    "id": "2",
+    "name": "Test User",
+    "email": "test@test.com",
+    "password": "test123"
+  },
+  {
+    "name": "Ivan Ivanov",
+    "email": "ivan@gmail.com",
+    "password": "ivanov",
+    "id": "1776004594879"
+  },
+  {
+    "name": "Dima Dima",
+    "email": "dima@email.com",
+    "password": "dimadima",
+    "id": "1776005555454"
+  },
+  {
+    "name": "AAAA DDDD",
+    "email": "aaaddd@email.ru",
+    "password": "aaaddd123",
+    "id": "1778576688577",
+    "balance": 0
+  }
+]
